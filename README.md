@@ -93,7 +93,3 @@ Kitapçığın 98. sayfasındaki görünüşleri ve 117. sayfasındaki perspekti
 Sayfanın başındaki ZIP bağlantısından bütün projeyi indirin ve arşivi bir klasöre çıkarın. Ana montajla aynı dizindeki **parcalar** klasörünü koruyun. SolidWorks 2026 içinde **gazi-pres-r1.sldasm** dosyasını açın. Bir bileşenin eskizlerine ve katı özelliklerine erişmek için montaj ağacından o parçayı açın. Eskizler serbest çizildi. Ölçüler [Python betiğinde](swbuild.py) tanımlı. Parçalarda yapılan değişikliklerden sonra sabit yerleşimleri ve temasları tekrar denetleyin.
 
 SolidWorks olmadan incelemek için **Gazi-3D.html** dosyasını indirip WebGL destekli tarayıcıda açın. Soldaki gruplar ayrı ayrı gizlenebilir. Parçanın üstüne gelince dosya adı görünür. Önizleme SolidWorks grafik üçgenlerini kullanır ve ağ bağlantısı gerektirmez.
-
-## Yöntem
-
-Modeli ve sunum dosyalarını yapay zekâ desteğiyle hazırladım. Parçaları Python betiğiyle SolidWorks COM arayüzü üzerinden oluşturdum. Render ve animasyonda Blender Cycles kullandım. [Makinalar](https://github.com/TurkisiEngineering/makinalar/tree/main/dolum-kapatma-makinasi) projesinin parça listesi ve montaj grupları, [CAD Hub](https://github.com/TurkisiEngineering/turkisi-cad-hub/tree/main/yayinlar/2026-12-24-pmc-1002-bardak-makinesi) sayfasının kaynak, inceleme ve sınırları birlikte sunma biçimi örnek alındı. Pres geometrisi lisans kitapçığından yeniden kuruldu.
