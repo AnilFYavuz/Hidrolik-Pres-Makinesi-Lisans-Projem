@@ -1,0 +1,847 @@
+{
+  "D1": {
+    "value": 4,
+    "how": "Bağlı dikme örneklerini say"
+  },
+  "D2": {
+    "value": 1300.0,
+    "how": "Sağ dikmelerin min X değeri eksi sol dikmelerin maks X değeri"
+  },
+  "D3": {
+    "value": 329.99999999999994,
+    "how": "Ön dikmelerin min Z değeri eksi arka dikmelerin maks Z değeri"
+  },
+  "D4": {
+    "value": 165.0000000000001,
+    "how": "01-dikme-2 uç yüz aralığı, GetExtremePoint"
+  },
+  "D5": {
+    "value": 2150.0,
+    "how": "01-dikme-2 uç yüz aralığı, GetExtremePoint"
+  },
+  "D6": {
+    "value": 30.00000000000003,
+    "how": "01-dikme-2 uç yüz aralığı, GetExtremePoint"
+  },
+  "D7": {
+    "value": -732.5,
+    "how": "01-dikme-2 uç yüz koordinatları ortalaması"
+  },
+  "D8": {
+    "value": 180.0,
+    "how": "01-dikme-2 uç yüz koordinatları ortalaması"
+  },
+  "D9": {
+    "value": 0.0,
+    "how": "01-dikme-2 en alt nokta"
+  },
+  "D10": {
+    "value": 10,
+    "how": "01-dikme-2 tam geçişli silindirik iç yüz adedi"
+  },
+  "D11": {
+    "value": 42.0,
+    "how": "01-dikme-2 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D12": {
+    "value": -732.5,
+    "how": "01-dikme-2 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D13": {
+    "value": 270.0,
+    "how": "01-dikme-2 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D14": {
+    "value": 42.0,
+    "how": "01-dikme-2 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D15": {
+    "value": -732.5,
+    "how": "01-dikme-2 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D16": {
+    "value": 390.0,
+    "how": "01-dikme-2 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D17": {
+    "value": 42.0,
+    "how": "01-dikme-2 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D18": {
+    "value": -732.5,
+    "how": "01-dikme-2 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D19": {
+    "value": 510.0,
+    "how": "01-dikme-2 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D20": {
+    "value": 42.0,
+    "how": "01-dikme-2 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D21": {
+    "value": -732.5,
+    "how": "01-dikme-2 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D22": {
+    "value": 630.0,
+    "how": "01-dikme-2 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D23": {
+    "value": 42.0,
+    "how": "01-dikme-2 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D24": {
+    "value": -732.5,
+    "how": "01-dikme-2 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D25": {
+    "value": 750.0,
+    "how": "01-dikme-2 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D26": {
+    "value": 42.0,
+    "how": "01-dikme-2 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D27": {
+    "value": -732.5,
+    "how": "01-dikme-2 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D28": {
+    "value": 870.0,
+    "how": "01-dikme-2 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D29": {
+    "value": 42.0,
+    "how": "01-dikme-2 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D30": {
+    "value": -732.5,
+    "how": "01-dikme-2 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D31": {
+    "value": 990.0,
+    "how": "01-dikme-2 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D32": {
+    "value": 42.0,
+    "how": "01-dikme-2 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D33": {
+    "value": -732.5,
+    "how": "01-dikme-2 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D34": {
+    "value": 1110.0,
+    "how": "01-dikme-2 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D35": {
+    "value": 42.0,
+    "how": "01-dikme-2 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D36": {
+    "value": -732.5,
+    "how": "01-dikme-2 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D37": {
+    "value": 1230.0,
+    "how": "01-dikme-2 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D38": {
+    "value": 42.0,
+    "how": "01-dikme-2 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D39": {
+    "value": -732.5,
+    "how": "01-dikme-2 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D40": {
+    "value": 1870.0,
+    "how": "01-dikme-2 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D41": {
+    "value": 165.0000000000001,
+    "how": "01-dikme-4 uç yüz aralığı, GetExtremePoint"
+  },
+  "D42": {
+    "value": 2150.0,
+    "how": "01-dikme-4 uç yüz aralığı, GetExtremePoint"
+  },
+  "D43": {
+    "value": 30.00000000000003,
+    "how": "01-dikme-4 uç yüz aralığı, GetExtremePoint"
+  },
+  "D44": {
+    "value": 732.5,
+    "how": "01-dikme-4 uç yüz koordinatları ortalaması"
+  },
+  "D45": {
+    "value": 180.0,
+    "how": "01-dikme-4 uç yüz koordinatları ortalaması"
+  },
+  "D46": {
+    "value": 0.0,
+    "how": "01-dikme-4 en alt nokta"
+  },
+  "D47": {
+    "value": 10,
+    "how": "01-dikme-4 tam geçişli silindirik iç yüz adedi"
+  },
+  "D48": {
+    "value": 42.0,
+    "how": "01-dikme-4 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D49": {
+    "value": 732.5,
+    "how": "01-dikme-4 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D50": {
+    "value": 270.0,
+    "how": "01-dikme-4 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D51": {
+    "value": 42.0,
+    "how": "01-dikme-4 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D52": {
+    "value": 732.5,
+    "how": "01-dikme-4 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D53": {
+    "value": 390.0,
+    "how": "01-dikme-4 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D54": {
+    "value": 42.0,
+    "how": "01-dikme-4 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D55": {
+    "value": 732.5,
+    "how": "01-dikme-4 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D56": {
+    "value": 510.0,
+    "how": "01-dikme-4 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D57": {
+    "value": 42.0,
+    "how": "01-dikme-4 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D58": {
+    "value": 732.5,
+    "how": "01-dikme-4 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D59": {
+    "value": 630.0,
+    "how": "01-dikme-4 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D60": {
+    "value": 42.0,
+    "how": "01-dikme-4 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D61": {
+    "value": 732.5,
+    "how": "01-dikme-4 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D62": {
+    "value": 750.0,
+    "how": "01-dikme-4 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D63": {
+    "value": 42.0,
+    "how": "01-dikme-4 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D64": {
+    "value": 732.5,
+    "how": "01-dikme-4 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D65": {
+    "value": 870.0,
+    "how": "01-dikme-4 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D66": {
+    "value": 42.0,
+    "how": "01-dikme-4 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D67": {
+    "value": 732.5,
+    "how": "01-dikme-4 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D68": {
+    "value": 990.0,
+    "how": "01-dikme-4 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D69": {
+    "value": 42.0,
+    "how": "01-dikme-4 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D70": {
+    "value": 732.5,
+    "how": "01-dikme-4 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D71": {
+    "value": 1110.0,
+    "how": "01-dikme-4 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D72": {
+    "value": 42.0,
+    "how": "01-dikme-4 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D73": {
+    "value": 732.5,
+    "how": "01-dikme-4 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D74": {
+    "value": 1230.0,
+    "how": "01-dikme-4 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D75": {
+    "value": 42.0,
+    "how": "01-dikme-4 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D76": {
+    "value": 732.5,
+    "how": "01-dikme-4 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D77": {
+    "value": 1870.0,
+    "how": "01-dikme-4 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D78": {
+    "value": 165.0000000000001,
+    "how": "01-dikme-1 uç yüz aralığı, GetExtremePoint"
+  },
+  "D79": {
+    "value": 2150.0,
+    "how": "01-dikme-1 uç yüz aralığı, GetExtremePoint"
+  },
+  "D80": {
+    "value": 30.00000000000003,
+    "how": "01-dikme-1 uç yüz aralığı, GetExtremePoint"
+  },
+  "D81": {
+    "value": -732.5,
+    "how": "01-dikme-1 uç yüz koordinatları ortalaması"
+  },
+  "D82": {
+    "value": -180.0,
+    "how": "01-dikme-1 uç yüz koordinatları ortalaması"
+  },
+  "D83": {
+    "value": 0.0,
+    "how": "01-dikme-1 en alt nokta"
+  },
+  "D84": {
+    "value": 10,
+    "how": "01-dikme-1 tam geçişli silindirik iç yüz adedi"
+  },
+  "D85": {
+    "value": 42.0,
+    "how": "01-dikme-1 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D86": {
+    "value": -732.5,
+    "how": "01-dikme-1 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D87": {
+    "value": 270.0,
+    "how": "01-dikme-1 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D88": {
+    "value": 42.0,
+    "how": "01-dikme-1 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D89": {
+    "value": -732.5,
+    "how": "01-dikme-1 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D90": {
+    "value": 390.0,
+    "how": "01-dikme-1 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D91": {
+    "value": 42.0,
+    "how": "01-dikme-1 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D92": {
+    "value": -732.5,
+    "how": "01-dikme-1 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D93": {
+    "value": 510.0,
+    "how": "01-dikme-1 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D94": {
+    "value": 42.0,
+    "how": "01-dikme-1 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D95": {
+    "value": -732.5,
+    "how": "01-dikme-1 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D96": {
+    "value": 630.0,
+    "how": "01-dikme-1 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D97": {
+    "value": 42.0,
+    "how": "01-dikme-1 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D98": {
+    "value": -732.5,
+    "how": "01-dikme-1 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D99": {
+    "value": 750.0,
+    "how": "01-dikme-1 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D100": {
+    "value": 42.0,
+    "how": "01-dikme-1 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D101": {
+    "value": -732.5,
+    "how": "01-dikme-1 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D102": {
+    "value": 870.0,
+    "how": "01-dikme-1 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D103": {
+    "value": 42.0,
+    "how": "01-dikme-1 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D104": {
+    "value": -732.5,
+    "how": "01-dikme-1 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D105": {
+    "value": 990.0,
+    "how": "01-dikme-1 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D106": {
+    "value": 42.0,
+    "how": "01-dikme-1 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D107": {
+    "value": -732.5,
+    "how": "01-dikme-1 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D108": {
+    "value": 1110.0,
+    "how": "01-dikme-1 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D109": {
+    "value": 42.0,
+    "how": "01-dikme-1 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D110": {
+    "value": -732.5,
+    "how": "01-dikme-1 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D111": {
+    "value": 1230.0,
+    "how": "01-dikme-1 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D112": {
+    "value": 42.0,
+    "how": "01-dikme-1 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D113": {
+    "value": -732.5,
+    "how": "01-dikme-1 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D114": {
+    "value": 1870.0,
+    "how": "01-dikme-1 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D115": {
+    "value": 165.0000000000001,
+    "how": "01-dikme-3 uç yüz aralığı, GetExtremePoint"
+  },
+  "D116": {
+    "value": 2150.0,
+    "how": "01-dikme-3 uç yüz aralığı, GetExtremePoint"
+  },
+  "D117": {
+    "value": 30.00000000000003,
+    "how": "01-dikme-3 uç yüz aralığı, GetExtremePoint"
+  },
+  "D118": {
+    "value": 732.5,
+    "how": "01-dikme-3 uç yüz koordinatları ortalaması"
+  },
+  "D119": {
+    "value": -180.0,
+    "how": "01-dikme-3 uç yüz koordinatları ortalaması"
+  },
+  "D120": {
+    "value": 0.0,
+    "how": "01-dikme-3 en alt nokta"
+  },
+  "D121": {
+    "value": 10,
+    "how": "01-dikme-3 tam geçişli silindirik iç yüz adedi"
+  },
+  "D122": {
+    "value": 42.0,
+    "how": "01-dikme-3 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D123": {
+    "value": 732.5,
+    "how": "01-dikme-3 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D124": {
+    "value": 270.0,
+    "how": "01-dikme-3 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D125": {
+    "value": 42.0,
+    "how": "01-dikme-3 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D126": {
+    "value": 732.5,
+    "how": "01-dikme-3 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D127": {
+    "value": 390.0,
+    "how": "01-dikme-3 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D128": {
+    "value": 42.0,
+    "how": "01-dikme-3 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D129": {
+    "value": 732.5,
+    "how": "01-dikme-3 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D130": {
+    "value": 510.0,
+    "how": "01-dikme-3 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D131": {
+    "value": 42.0,
+    "how": "01-dikme-3 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D132": {
+    "value": 732.5,
+    "how": "01-dikme-3 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D133": {
+    "value": 630.0,
+    "how": "01-dikme-3 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D134": {
+    "value": 42.0,
+    "how": "01-dikme-3 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D135": {
+    "value": 732.5,
+    "how": "01-dikme-3 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D136": {
+    "value": 750.0,
+    "how": "01-dikme-3 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D137": {
+    "value": 42.0,
+    "how": "01-dikme-3 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D138": {
+    "value": 732.5,
+    "how": "01-dikme-3 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D139": {
+    "value": 870.0,
+    "how": "01-dikme-3 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D140": {
+    "value": 42.0,
+    "how": "01-dikme-3 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D141": {
+    "value": 732.5,
+    "how": "01-dikme-3 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D142": {
+    "value": 990.0,
+    "how": "01-dikme-3 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D143": {
+    "value": 42.0,
+    "how": "01-dikme-3 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D144": {
+    "value": 732.5,
+    "how": "01-dikme-3 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D145": {
+    "value": 1110.0,
+    "how": "01-dikme-3 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D146": {
+    "value": 42.0,
+    "how": "01-dikme-3 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D147": {
+    "value": 732.5,
+    "how": "01-dikme-3 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D148": {
+    "value": 1230.0,
+    "how": "01-dikme-3 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D149": {
+    "value": 42.0,
+    "how": "01-dikme-3 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D150": {
+    "value": 732.5,
+    "how": "01-dikme-3 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D151": {
+    "value": 1870.0,
+    "how": "01-dikme-3 CylinderParams, eksen dönüşümü ve çift yarıçap, yüz alanıyla geçiş kontrolü"
+  },
+  "D152": {
+    "value": 2,
+    "how": "Profil katı örnekleri"
+  },
+  "D153": {
+    "value": 1800.0,
+    "how": "03-upn-400-2 GetExtremePoint uç yüz aralığı"
+  },
+  "D154": {
+    "value": 400.0,
+    "how": "03-upn-400-2 GetExtremePoint uç yüz aralığı"
+  },
+  "D155": {
+    "value": 110.0,
+    "how": "03-upn-400-2 GetExtremePoint uç yüz aralığı"
+  },
+  "D156": {
+    "value": 14.000000000000028,
+    "how": "03-upn-400-2 PlaneParams, gövde Z düzlemleri farkı"
+  },
+  "D157": {
+    "value": 18.000000000000114,
+    "how": "03-upn-400-2 PlaneParams alt flanş Y aralığı, üstte eşitlik kontrolü"
+  },
+  "D158": {
+    "value": 1800.0,
+    "how": "03-upn-400-1 GetExtremePoint uç yüz aralığı"
+  },
+  "D159": {
+    "value": 400.0,
+    "how": "03-upn-400-1 GetExtremePoint uç yüz aralığı"
+  },
+  "D160": {
+    "value": 110.0,
+    "how": "03-upn-400-1 GetExtremePoint uç yüz aralığı"
+  },
+  "D161": {
+    "value": 14.000000000000028,
+    "how": "03-upn-400-1 PlaneParams, gövde Z düzlemleri farkı"
+  },
+  "D162": {
+    "value": 18.000000000000114,
+    "how": "03-upn-400-1 PlaneParams alt flanş Y aralığı, üstte eşitlik kontrolü"
+  },
+  "D163": {
+    "value": 2,
+    "how": "Profil katı örnekleri"
+  },
+  "D164": {
+    "value": 1800.0,
+    "how": "02-ipn-380-2 GetExtremePoint uç yüz aralığı"
+  },
+  "D165": {
+    "value": 379.9999999999998,
+    "how": "02-ipn-380-2 GetExtremePoint uç yüz aralığı"
+  },
+  "D166": {
+    "value": 149.0,
+    "how": "02-ipn-380-2 GetExtremePoint uç yüz aralığı"
+  },
+  "D167": {
+    "value": 13.699999999999989,
+    "how": "02-ipn-380-2 PlaneParams, gövde Z düzlemleri farkı"
+  },
+  "D168": {
+    "value": 20.5,
+    "how": "02-ipn-380-2 PlaneParams alt flanş Y aralığı, üstte eşitlik kontrolü"
+  },
+  "D169": {
+    "value": 1800.0,
+    "how": "02-ipn-380-1 GetExtremePoint uç yüz aralığı"
+  },
+  "D170": {
+    "value": 379.9999999999998,
+    "how": "02-ipn-380-1 GetExtremePoint uç yüz aralığı"
+  },
+  "D171": {
+    "value": 149.0,
+    "how": "02-ipn-380-1 GetExtremePoint uç yüz aralığı"
+  },
+  "D172": {
+    "value": 13.699999999999989,
+    "how": "02-ipn-380-1 PlaneParams, gövde Z düzlemleri farkı"
+  },
+  "D173": {
+    "value": 20.5,
+    "how": "02-ipn-380-1 PlaneParams alt flanş Y aralığı, üstte eşitlik kontrolü"
+  },
+  "D174": {
+    "value": -732.5,
+    "how": "04-alt-pim-1 dış yüz CylinderParams ve Transform2"
+  },
+  "D175": {
+    "value": 630.0,
+    "how": "04-alt-pim-1 dış yüz CylinderParams ve Transform2"
+  },
+  "D176": {
+    "value": 42.0,
+    "how": "04-alt-pim-1 dış yüz CylinderParams ve Transform2"
+  },
+  "D177": {
+    "value": -732.5,
+    "how": "04-alt-pim-2 dış yüz CylinderParams ve Transform2"
+  },
+  "D178": {
+    "value": 750.0,
+    "how": "04-alt-pim-2 dış yüz CylinderParams ve Transform2"
+  },
+  "D179": {
+    "value": 42.0,
+    "how": "04-alt-pim-2 dış yüz CylinderParams ve Transform2"
+  },
+  "D180": {
+    "value": -732.5,
+    "how": "04-alt-pim-3 dış yüz CylinderParams ve Transform2"
+  },
+  "D181": {
+    "value": 870.0,
+    "how": "04-alt-pim-3 dış yüz CylinderParams ve Transform2"
+  },
+  "D182": {
+    "value": 42.0,
+    "how": "04-alt-pim-3 dış yüz CylinderParams ve Transform2"
+  },
+  "D183": {
+    "value": -732.5,
+    "how": "04-ust-pim-1 dış yüz CylinderParams ve Transform2"
+  },
+  "D184": {
+    "value": 1870.0,
+    "how": "04-ust-pim-1 dış yüz CylinderParams ve Transform2"
+  },
+  "D185": {
+    "value": 42.0,
+    "how": "04-ust-pim-1 dış yüz CylinderParams ve Transform2"
+  },
+  "D186": {
+    "value": 732.5,
+    "how": "04-alt-pim-4 dış yüz CylinderParams ve Transform2"
+  },
+  "D187": {
+    "value": 630.0,
+    "how": "04-alt-pim-4 dış yüz CylinderParams ve Transform2"
+  },
+  "D188": {
+    "value": 42.0,
+    "how": "04-alt-pim-4 dış yüz CylinderParams ve Transform2"
+  },
+  "D189": {
+    "value": 732.5,
+    "how": "04-alt-pim-5 dış yüz CylinderParams ve Transform2"
+  },
+  "D190": {
+    "value": 750.0,
+    "how": "04-alt-pim-5 dış yüz CylinderParams ve Transform2"
+  },
+  "D191": {
+    "value": 42.0,
+    "how": "04-alt-pim-5 dış yüz CylinderParams ve Transform2"
+  },
+  "D192": {
+    "value": 732.5,
+    "how": "04-alt-pim-6 dış yüz CylinderParams ve Transform2"
+  },
+  "D193": {
+    "value": 870.0,
+    "how": "04-alt-pim-6 dış yüz CylinderParams ve Transform2"
+  },
+  "D194": {
+    "value": 42.0,
+    "how": "04-alt-pim-6 dış yüz CylinderParams ve Transform2"
+  },
+  "D195": {
+    "value": 732.5,
+    "how": "04-ust-pim-2 dış yüz CylinderParams ve Transform2"
+  },
+  "D196": {
+    "value": 1870.0,
+    "how": "04-ust-pim-2 dış yüz CylinderParams ve Transform2"
+  },
+  "D197": {
+    "value": 42.0,
+    "how": "04-ust-pim-2 dış yüz CylinderParams ve Transform2"
+  },
+  "D198": {
+    "value": 280.0,
+    "how": "Gömlek ve mil CylinderParams, ortak Y ekseni ve yarıçaptan çap"
+  },
+  "D199": {
+    "value": 224.0,
+    "how": "Gömlek ve mil CylinderParams, ortak Y ekseni ve yarıçaptan çap"
+  },
+  "D200": {
+    "value": 95.0,
+    "how": "Gömlek ve mil CylinderParams, ortak Y ekseni ve yarıçaptan çap"
+  },
+  "D201": {
+    "value": 0.0,
+    "how": "Gömlek ve mil CylinderParams, ortak Y ekseni ve yarıçaptan çap"
+  },
+  "D202": {
+    "value": 0.0,
+    "how": "Gömlek ve mil CylinderParams, ortak Y ekseni ve yarıçaptan çap"
+  },
+  "D203": {
+    "value": 400.0,
+    "how": "Piston ve alt flanş aralığı ile koç ve pabuç üst kotu farkının küçüğü, şartname sınırına kadar"
+  },
+  "V0": {
+    "value": 4,
+    "how": "GetBodies2 ile dikme örneklerindeki katılar"
+  },
+  "V1": {
+    "value": 40907469.16772028,
+    "how": "Dikme GetMassProperties hacimleri toplamı, m³ × 10⁹"
+  },
+  "V2": {
+    "value": [
+      -900.0,
+      900.0
+    ],
+    "how": "Her katı için GetExtremePoint, Transform2 ile montaj uçları"
+  },
+  "V3": {
+    "value": [
+      -25.0,
+      2700.0
+    ],
+    "how": "Her katı için GetExtremePoint, Transform2 ile montaj uçları"
+  },
+  "V4": {
+    "value": [
+      -500.0,
+      500.0
+    ],
+    "how": "Her katı için GetExtremePoint, Transform2 ile montaj uçları"
+  },
+  "V5": {
+    "value": 1,
+    "how": "Her katıda IBody2.Check3, varsa IFaultEntity.Count"
+  }
+}

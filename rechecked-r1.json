@@ -1,0 +1,847 @@
+{
+  "D1": {
+    "value": 4,
+    "how": "Lama örnekleri"
+  },
+  "D2": {
+    "value": 1300.0,
+    "how": "Ön sağ iç yüz eksi sol iç yüz"
+  },
+  "D3": {
+    "value": 329.99999999999994,
+    "how": "Sol ön iç yüz eksi arka iç yüz"
+  },
+  "D4": {
+    "value": 165.0000000000001,
+    "how": "Transform2 ile taşınan uç yüzlerin farkı, ortası veya alt kotu"
+  },
+  "D5": {
+    "value": 2150.0,
+    "how": "Transform2 ile taşınan uç yüzlerin farkı, ortası veya alt kotu"
+  },
+  "D6": {
+    "value": 30.00000000000003,
+    "how": "Transform2 ile taşınan uç yüzlerin farkı, ortası veya alt kotu"
+  },
+  "D7": {
+    "value": -732.5,
+    "how": "Transform2 ile taşınan uç yüzlerin farkı, ortası veya alt kotu"
+  },
+  "D8": {
+    "value": 180.0,
+    "how": "Transform2 ile taşınan uç yüzlerin farkı, ortası veya alt kotu"
+  },
+  "D9": {
+    "value": 0.0,
+    "how": "Transform2 ile taşınan uç yüzlerin farkı, ortası veya alt kotu"
+  },
+  "D10": {
+    "value": 10,
+    "how": "Tam derinlikteki deliklerin silindirik yüz sayısı"
+  },
+  "D11": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D12": {
+    "value": -732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D13": {
+    "value": 270.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D14": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D15": {
+    "value": -732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D16": {
+    "value": 390.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D17": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D18": {
+    "value": -732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D19": {
+    "value": 510.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D20": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D21": {
+    "value": -732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D22": {
+    "value": 630.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D23": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D24": {
+    "value": -732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D25": {
+    "value": 750.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D26": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D27": {
+    "value": -732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D28": {
+    "value": 870.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D29": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D30": {
+    "value": -732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D31": {
+    "value": 990.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D32": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D33": {
+    "value": -732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D34": {
+    "value": 1110.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D35": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D36": {
+    "value": -732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D37": {
+    "value": 1230.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D38": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D39": {
+    "value": -732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D40": {
+    "value": 1870.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D41": {
+    "value": 165.0000000000001,
+    "how": "Transform2 ile taşınan uç yüzlerin farkı, ortası veya alt kotu"
+  },
+  "D42": {
+    "value": 2150.0,
+    "how": "Transform2 ile taşınan uç yüzlerin farkı, ortası veya alt kotu"
+  },
+  "D43": {
+    "value": 30.00000000000003,
+    "how": "Transform2 ile taşınan uç yüzlerin farkı, ortası veya alt kotu"
+  },
+  "D44": {
+    "value": 732.5,
+    "how": "Transform2 ile taşınan uç yüzlerin farkı, ortası veya alt kotu"
+  },
+  "D45": {
+    "value": 180.0,
+    "how": "Transform2 ile taşınan uç yüzlerin farkı, ortası veya alt kotu"
+  },
+  "D46": {
+    "value": 0.0,
+    "how": "Transform2 ile taşınan uç yüzlerin farkı, ortası veya alt kotu"
+  },
+  "D47": {
+    "value": 10,
+    "how": "Tam derinlikteki deliklerin silindirik yüz sayısı"
+  },
+  "D48": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D49": {
+    "value": 732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D50": {
+    "value": 270.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D51": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D52": {
+    "value": 732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D53": {
+    "value": 390.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D54": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D55": {
+    "value": 732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D56": {
+    "value": 510.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D57": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D58": {
+    "value": 732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D59": {
+    "value": 630.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D60": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D61": {
+    "value": 732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D62": {
+    "value": 750.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D63": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D64": {
+    "value": 732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D65": {
+    "value": 870.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D66": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D67": {
+    "value": 732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D68": {
+    "value": 990.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D69": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D70": {
+    "value": 732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D71": {
+    "value": 1110.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D72": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D73": {
+    "value": 732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D74": {
+    "value": 1230.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D75": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D76": {
+    "value": 732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D77": {
+    "value": 1870.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D78": {
+    "value": 165.0000000000001,
+    "how": "Transform2 ile taşınan uç yüzlerin farkı, ortası veya alt kotu"
+  },
+  "D79": {
+    "value": 2150.0,
+    "how": "Transform2 ile taşınan uç yüzlerin farkı, ortası veya alt kotu"
+  },
+  "D80": {
+    "value": 30.00000000000003,
+    "how": "Transform2 ile taşınan uç yüzlerin farkı, ortası veya alt kotu"
+  },
+  "D81": {
+    "value": -732.5,
+    "how": "Transform2 ile taşınan uç yüzlerin farkı, ortası veya alt kotu"
+  },
+  "D82": {
+    "value": -180.0,
+    "how": "Transform2 ile taşınan uç yüzlerin farkı, ortası veya alt kotu"
+  },
+  "D83": {
+    "value": 0.0,
+    "how": "Transform2 ile taşınan uç yüzlerin farkı, ortası veya alt kotu"
+  },
+  "D84": {
+    "value": 10,
+    "how": "Tam derinlikteki deliklerin silindirik yüz sayısı"
+  },
+  "D85": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D86": {
+    "value": -732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D87": {
+    "value": 270.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D88": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D89": {
+    "value": -732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D90": {
+    "value": 390.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D91": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D92": {
+    "value": -732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D93": {
+    "value": 510.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D94": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D95": {
+    "value": -732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D96": {
+    "value": 630.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D97": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D98": {
+    "value": -732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D99": {
+    "value": 750.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D100": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D101": {
+    "value": -732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D102": {
+    "value": 870.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D103": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D104": {
+    "value": -732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D105": {
+    "value": 990.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D106": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D107": {
+    "value": -732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D108": {
+    "value": 1110.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D109": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D110": {
+    "value": -732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D111": {
+    "value": 1230.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D112": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D113": {
+    "value": -732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D114": {
+    "value": 1870.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D115": {
+    "value": 165.0000000000001,
+    "how": "Transform2 ile taşınan uç yüzlerin farkı, ortası veya alt kotu"
+  },
+  "D116": {
+    "value": 2150.0,
+    "how": "Transform2 ile taşınan uç yüzlerin farkı, ortası veya alt kotu"
+  },
+  "D117": {
+    "value": 30.00000000000003,
+    "how": "Transform2 ile taşınan uç yüzlerin farkı, ortası veya alt kotu"
+  },
+  "D118": {
+    "value": 732.5,
+    "how": "Transform2 ile taşınan uç yüzlerin farkı, ortası veya alt kotu"
+  },
+  "D119": {
+    "value": -180.0,
+    "how": "Transform2 ile taşınan uç yüzlerin farkı, ortası veya alt kotu"
+  },
+  "D120": {
+    "value": 0.0,
+    "how": "Transform2 ile taşınan uç yüzlerin farkı, ortası veya alt kotu"
+  },
+  "D121": {
+    "value": 10,
+    "how": "Tam derinlikteki deliklerin silindirik yüz sayısı"
+  },
+  "D122": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D123": {
+    "value": 732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D124": {
+    "value": 270.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D125": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D126": {
+    "value": 732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D127": {
+    "value": 390.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D128": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D129": {
+    "value": 732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D130": {
+    "value": 510.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D131": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D132": {
+    "value": 732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D133": {
+    "value": 630.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D134": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D135": {
+    "value": 732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D136": {
+    "value": 750.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D137": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D138": {
+    "value": 732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D139": {
+    "value": 870.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D140": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D141": {
+    "value": 732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D142": {
+    "value": 990.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D143": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D144": {
+    "value": 732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D145": {
+    "value": 1110.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D146": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D147": {
+    "value": 732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D148": {
+    "value": 1230.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D149": {
+    "value": 42.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D150": {
+    "value": 732.5,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D151": {
+    "value": 1870.0,
+    "how": "CylinderParams, tam geçişi yüz alanı / çevre ile sınandı"
+  },
+  "D152": {
+    "value": 2,
+    "how": "Profil örnekleri"
+  },
+  "D153": {
+    "value": 1800.0,
+    "how": "Uç noktalar ve PlaneParams ile profil yüz aralıkları"
+  },
+  "D154": {
+    "value": 400.0,
+    "how": "Uç noktalar ve PlaneParams ile profil yüz aralıkları"
+  },
+  "D155": {
+    "value": 110.0,
+    "how": "Uç noktalar ve PlaneParams ile profil yüz aralıkları"
+  },
+  "D156": {
+    "value": 14.000000000000028,
+    "how": "Uç noktalar ve PlaneParams ile profil yüz aralıkları"
+  },
+  "D157": {
+    "value": 18.000000000000114,
+    "how": "Uç noktalar ve PlaneParams ile profil yüz aralıkları"
+  },
+  "D158": {
+    "value": 1800.0,
+    "how": "Uç noktalar ve PlaneParams ile profil yüz aralıkları"
+  },
+  "D159": {
+    "value": 400.0,
+    "how": "Uç noktalar ve PlaneParams ile profil yüz aralıkları"
+  },
+  "D160": {
+    "value": 110.0,
+    "how": "Uç noktalar ve PlaneParams ile profil yüz aralıkları"
+  },
+  "D161": {
+    "value": 14.000000000000028,
+    "how": "Uç noktalar ve PlaneParams ile profil yüz aralıkları"
+  },
+  "D162": {
+    "value": 18.000000000000114,
+    "how": "Uç noktalar ve PlaneParams ile profil yüz aralıkları"
+  },
+  "D163": {
+    "value": 2,
+    "how": "Profil örnekleri"
+  },
+  "D164": {
+    "value": 1800.0,
+    "how": "Uç noktalar ve PlaneParams ile profil yüz aralıkları"
+  },
+  "D165": {
+    "value": 379.9999999999998,
+    "how": "Uç noktalar ve PlaneParams ile profil yüz aralıkları"
+  },
+  "D166": {
+    "value": 149.0,
+    "how": "Uç noktalar ve PlaneParams ile profil yüz aralıkları"
+  },
+  "D167": {
+    "value": 13.699999999999989,
+    "how": "Uç noktalar ve PlaneParams ile profil yüz aralıkları"
+  },
+  "D168": {
+    "value": 20.499999999999773,
+    "how": "Uç noktalar ve PlaneParams ile profil yüz aralıkları"
+  },
+  "D169": {
+    "value": 1800.0,
+    "how": "Uç noktalar ve PlaneParams ile profil yüz aralıkları"
+  },
+  "D170": {
+    "value": 379.9999999999998,
+    "how": "Uç noktalar ve PlaneParams ile profil yüz aralıkları"
+  },
+  "D171": {
+    "value": 149.0,
+    "how": "Uç noktalar ve PlaneParams ile profil yüz aralıkları"
+  },
+  "D172": {
+    "value": 13.699999999999989,
+    "how": "Uç noktalar ve PlaneParams ile profil yüz aralıkları"
+  },
+  "D173": {
+    "value": 20.499999999999773,
+    "how": "Uç noktalar ve PlaneParams ile profil yüz aralıkları"
+  },
+  "D174": {
+    "value": -732.5,
+    "how": "Pim ana silindirinin montaj ekseni ve çift yarıçapı"
+  },
+  "D175": {
+    "value": 630.0,
+    "how": "Pim ana silindirinin montaj ekseni ve çift yarıçapı"
+  },
+  "D176": {
+    "value": 42.0,
+    "how": "Pim ana silindirinin montaj ekseni ve çift yarıçapı"
+  },
+  "D177": {
+    "value": -732.5,
+    "how": "Pim ana silindirinin montaj ekseni ve çift yarıçapı"
+  },
+  "D178": {
+    "value": 750.0,
+    "how": "Pim ana silindirinin montaj ekseni ve çift yarıçapı"
+  },
+  "D179": {
+    "value": 42.0,
+    "how": "Pim ana silindirinin montaj ekseni ve çift yarıçapı"
+  },
+  "D180": {
+    "value": -732.5,
+    "how": "Pim ana silindirinin montaj ekseni ve çift yarıçapı"
+  },
+  "D181": {
+    "value": 870.0,
+    "how": "Pim ana silindirinin montaj ekseni ve çift yarıçapı"
+  },
+  "D182": {
+    "value": 42.0,
+    "how": "Pim ana silindirinin montaj ekseni ve çift yarıçapı"
+  },
+  "D183": {
+    "value": -732.5,
+    "how": "Pim ana silindirinin montaj ekseni ve çift yarıçapı"
+  },
+  "D184": {
+    "value": 1870.0,
+    "how": "Pim ana silindirinin montaj ekseni ve çift yarıçapı"
+  },
+  "D185": {
+    "value": 42.0,
+    "how": "Pim ana silindirinin montaj ekseni ve çift yarıçapı"
+  },
+  "D186": {
+    "value": 732.5,
+    "how": "Pim ana silindirinin montaj ekseni ve çift yarıçapı"
+  },
+  "D187": {
+    "value": 630.0,
+    "how": "Pim ana silindirinin montaj ekseni ve çift yarıçapı"
+  },
+  "D188": {
+    "value": 42.0,
+    "how": "Pim ana silindirinin montaj ekseni ve çift yarıçapı"
+  },
+  "D189": {
+    "value": 732.5,
+    "how": "Pim ana silindirinin montaj ekseni ve çift yarıçapı"
+  },
+  "D190": {
+    "value": 750.0,
+    "how": "Pim ana silindirinin montaj ekseni ve çift yarıçapı"
+  },
+  "D191": {
+    "value": 42.0,
+    "how": "Pim ana silindirinin montaj ekseni ve çift yarıçapı"
+  },
+  "D192": {
+    "value": 732.5,
+    "how": "Pim ana silindirinin montaj ekseni ve çift yarıçapı"
+  },
+  "D193": {
+    "value": 870.0,
+    "how": "Pim ana silindirinin montaj ekseni ve çift yarıçapı"
+  },
+  "D194": {
+    "value": 42.0,
+    "how": "Pim ana silindirinin montaj ekseni ve çift yarıçapı"
+  },
+  "D195": {
+    "value": 732.5,
+    "how": "Pim ana silindirinin montaj ekseni ve çift yarıçapı"
+  },
+  "D196": {
+    "value": 1870.0,
+    "how": "Pim ana silindirinin montaj ekseni ve çift yarıçapı"
+  },
+  "D197": {
+    "value": 42.0,
+    "how": "Pim ana silindirinin montaj ekseni ve çift yarıçapı"
+  },
+  "D198": {
+    "value": 280.0,
+    "how": "Gömlek ve mil silindirleri, ortak eksen montajda"
+  },
+  "D199": {
+    "value": 224.0,
+    "how": "Gömlek ve mil silindirleri, ortak eksen montajda"
+  },
+  "D200": {
+    "value": 95.0,
+    "how": "Gömlek ve mil silindirleri, ortak eksen montajda"
+  },
+  "D201": {
+    "value": 0.0,
+    "how": "Gömlek ve mil silindirleri, ortak eksen montajda"
+  },
+  "D202": {
+    "value": 0.0,
+    "how": "Gömlek ve mil silindirleri, ortak eksen montajda"
+  },
+  "D203": {
+    "value": 400.0,
+    "how": "Piston altı ve flanş arası ile koç altı ve pabuç üstü farklarının en küçüğü, hedefle sınırlı"
+  },
+  "V0": {
+    "value": 4,
+    "how": "Lama katıları GetBodies2"
+  },
+  "V1": {
+    "value": 40907469.16772028,
+    "how": "GetMassProperties hacim toplamı × 10⁹ birim dönüşümü"
+  },
+  "V2": {
+    "value": [
+      -900.0,
+      900.0
+    ],
+    "how": "Her katının iki yönde GetExtremePoint sonucu, montaj düzlemine taşındı"
+  },
+  "V3": {
+    "value": [
+      -25.0,
+      2700.0
+    ],
+    "how": "Her katının iki yönde GetExtremePoint sonucu, montaj düzlemine taşındı"
+  },
+  "V4": {
+    "value": [
+      -500.0,
+      500.0
+    ],
+    "how": "Her katının iki yönde GetExtremePoint sonucu, montaj düzlemine taşındı"
+  },
+  "V5": {
+    "value": 1,
+    "how": "Tüm katılar için Check3.Count sıfır mı"
+  }
+}
